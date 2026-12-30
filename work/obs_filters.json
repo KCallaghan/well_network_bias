@@ -1,0 +1,15 @@
+{
+ "readings_raw": 10050411,
+ "after_static": 9692776,
+ "after_nonnegative": 9414543,
+ "after_max_depth": 9414221,
+ "readings_with_well_depth": 8749435,
+ "after_well_depth": 9408211,
+ "after_duplicates": 9407200,
+ "wells": 860829,
+ "wells_without_coordinates": 42,
+ "wells_since1990": 221743,
+ "wells_without_coordinates_since1990": 42,
+ "wells_since2000": 112306,
+ "wells_without_coordinates_since2000": 42
+}

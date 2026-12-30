@@ -1,0 +1,126 @@
+{
+ "all_seven": {
+  "m": {
+   "median_ratio": 1.760537948474983,
+   "mean_ratio_as_is": 1.9867228123015976,
+   "mean_ratio_same_mix_of_zones": {
+    "Land cover": {
+     "ratio": 1.4731789160212188,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity index": {
+     "ratio": 1.9395207153112075,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relief": {
+     "ratio": 1.1892118087848949,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relative well density": {
+     "ratio": 1.0926971636221332,
+     "share_of_well_cells_used": 1.0
+    },
+    "Typical depth": {
+     "ratio": 1.2442591633951203,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity x relief": {
+     "ratio": 1.1786329390303718,
+     "share_of_well_cells_used": 1.0
+    }
+   }
+  },
+  "log": {
+   "median_ratio": 1.1047895270171144,
+   "mean_ratio_as_is": 1.106867721748388,
+   "mean_ratio_same_mix_of_zones": {
+    "Land cover": {
+     "ratio": 1.047232611742908,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity index": {
+     "ratio": 1.0980408782685591,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relief": {
+     "ratio": 1.0201459283578922,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relative well density": {
+     "ratio": 0.9931238737282463,
+     "share_of_well_cells_used": 1.0
+    },
+    "Typical depth": {
+     "ratio": 1.0308101559137046,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity x relief": {
+     "ratio": 1.0272310736182182,
+     "share_of_well_cells_used": 1.0
+    }
+   }
+  }
+ },
+ "without_reinecke": {
+  "m": {
+   "median_ratio": 1.6886082089214802,
+   "mean_ratio_as_is": 1.6653685844937627,
+   "mean_ratio_same_mix_of_zones": {
+    "Land cover": {
+     "ratio": 1.3104136433965512,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity index": {
+     "ratio": 1.6179437835883559,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relief": {
+     "ratio": 1.096926297255038,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relative well density": {
+     "ratio": 1.0534621683452539,
+     "share_of_well_cells_used": 1.0
+    },
+    "Typical depth": {
+     "ratio": 1.1859307847703429,
+     "share_of_well_cells_used": 0.9998571212452304
+    },
+    "Aridity x relief": {
+     "ratio": 1.109016683806447,
+     "share_of_well_cells_used": 1.0
+    }
+   }
+  },
+  "log": {
+   "median_ratio": 1.0748649299998838,
+   "mean_ratio_as_is": 1.0697628576322376,
+   "mean_ratio_same_mix_of_zones": {
+    "Land cover": {
+     "ratio": 1.0348677407062215,
+     "share_of_well_cells_used": 1.0
+    },
+    "Aridity index": {
+     "ratio": 1.0621526953180462,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relief": {
+     "ratio": 1.014914029709357,
+     "share_of_well_cells_used": 1.0
+    },
+    "Relative well density": {
+     "ratio": 0.9780070867042997,
+     "share_of_well_cells_used": 1.0
+    },
+    "Typical depth": {
+     "ratio": 1.0321893423198834,
+     "share_of_well_cells_used": 0.9998571212452304
+    },
+    "Aridity x relief": {
+     "ratio": 1.0253283328093832,
+     "share_of_well_cells_used": 1.0
+    }
+   }
+  }
+ }
+}
